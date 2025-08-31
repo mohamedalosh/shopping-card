@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> ELCTRONECS SHOPE</title>
+  <link rel="stylesheet" href="elctronics.css">
+</head>
+<body>
+
+
+  <div id="filters">
+    <input type="text" id="search-name" placeholder=" ابحث بالاسم">
+    <input type="number" id="min-price" placeholder="السعر الأدنى">
+    <input type="number" id="max-price" placeholder="السعر الأقصى">
+
+  </div>
+
+  <button id="toggle-cart">🛒 عرض / إخفاء السلة (<span id="cart-total-items">0</span>)</button>
+
+
+  <div id="cart-container"
+    <h2>🛒 السلة</h2>
+    <ul id="cart-items"></ul>
+    <p>إجمالي السعر: <span id="cart-total-price">0</span> جنيه</p>
+    <button id="clear-cart">مسح كل السلة</button>
+  </div>
+
+
+  <div class="prodect-list">
+
+    <div class="prodct" data-id="1" data-price="1200">
+      <img src="1.jpg" alt="سماعة متعدد">
+      <h3>سماعة متعدد</h3>
+      <p>1200 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="2" data-price="700">
+      <img src="2.jpg" alt="سماعة ايربودز A8">
+      <h3>سماعة ايربودز A8</h3>
+      <p>700 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="3" data-price="690">
+      <img src="3.jpg" alt="هيدفون بلوتوث V5.3">
+      <h3>هيدفون بلوتوث V5.3</h3>
+      <p>690 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="4" data-price="850">
+      <img src="4.jpg" alt="سماعة رأس سلكية">
+      <h3>سماعة رأس سلكية</h3>
+      <p>850 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="5" data-price="1500">
+      <img src="5.jpg" alt="سماعة  جيمنج ">
+      <h3>سماعة  RGB</h3>
+      <p>1500 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="6" data-price="30000">
+      <img src="6.jpg" alt="لابتوب HP">
+      <h3>لابتوب HP</h3>
+      <p>30000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="7" data-price="9000">
+      <img src="7.jpg" alt="لابتوب Dell">
+      <h3>لابتوب Dell</h3>
+      <p>9000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="8" data-price="17000">
+      <img src="8.jpg" alt="لابتوب ديل ">
+      <h3> لاب ديل </h3>
+      <p>17000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="9" data-price="1500">
+      <img src="9.jpg" alt="  لاب توب hp ssd 265 ">
+      <h3> لاب توب hp ssd 265 </h3>
+      <p>15000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="10" data-price="40000">
+      <img src="10.jpg" alt="   لابتوب">
+      <h3> لاب توب think pad 16ram </h3>
+      <p>40000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="11" data-price="25000">
+      <img src="11.jpg" alt=" لابتوب hp ">
+    <h3>لابتوب hp 8 ram</h3>
+      <p>25000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="12" data-price="600">
+      <img src="12.jpg" alt="لاب توب">
+      <h3> لابتوب ايسوس ram32</h3>
+      <p>600 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="13" data-price="900">
+      <img src="13.jpg" alt= " لابتوب  جيمنج ">
+      <h3>لابتوب  جيمنج 16ram</h3>
+      <p>20000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="14" data-price="13000">
+      <img src="14.jfif" alt="تابلت سامسونج">
+      <h3>تابلت سامسونج</h3>
+      <p>13000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="15" data-price="12000">
+      <img src="15.jpg" alt="موبايل iPhone 12">
+      <h3>لابتوب ديل 8 ram</h3>
+      <p>12000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="16" data-price="50000">
+      <img src="16.jpg" alt="موبايل  Iphone">
+      <h3>ايفون 15</h3>
+      <p>5000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="17" data-price="18000">
+      <img src="17.jfif" alt="موبايل Xiaomi">
+      <h3>موبايل Xiaomi</h3>
+      <p>18000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="18" data-price="28000">
+      <img src="18.jpg" alt="موبايل Iphone">
+      <h3>موبايل Iphone</h3>
+      <p>28000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="19" data-price="22000">
+      <img src="19.jpg" alt="تلفون سامسونج A 3  ">
+ <h3>تلفون سامسونج A 36</h3>
+      <p>22000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="20" data-price="30000">
+      <img src="20.jpg" alt=" تلفون سامسونج " >
+<h3>تلفون سامسونج A 56</h3>
+      <p>30000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="21" data-price="1700">
+      <img src="21.jpg" alt="  ساعة ذكية بلوتوث 2R للرجال  ">
+      <h3> ساعة ذكية بلوتوث 2R للرجال   </h3>
+      <p>1700 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="22" data-price="4000">
+      <img src="22.jpg" alt="ساعه سمارت ">
+      <h3> ساعه سمارت   </h3> 
+      <p>4000 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+    <div class="prodct" data-id="23" data-price="1500">
+      <img src="23.jpg" alt="سماعه ضد المياه">
+      <h3>  ساعه ضد المياه</h3>
+      <p>1500 جنيه</p>
+      <button class="add-btn">Add +</button>
+      <button class="remove-btn">Remove -</button>
+    </div>
+
+  </div>
+
+  <script src="elctronics.js"></script>
+</body>
+</html>
